@@ -1,0 +1,11 @@
+[package]
+name = "visualizador_termico"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+macroquad = "0.4"
+# Usamos ureq porque es ligero y bloqueante (perfecto para hilos simples)
+ureq = "2.9" 
+byteorder = "1.5"
+
